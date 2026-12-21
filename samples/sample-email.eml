@@ -1,0 +1,10 @@
+From: Security Test <alert@example.invalid>
+Reply-To: support@example.test
+To: analyst@example.invalid
+Subject: Simulated account verification
+Content-Type: text/plain; charset=UTF-8
+
+Training sample only.
+
+Review the following simulated suspicious URL:
+http://account-check.example.invalid/verify
